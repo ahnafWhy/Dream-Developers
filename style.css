@@ -207,7 +207,7 @@ body {
 .project-tabs .active {
     color: darkturquoise;
     position: relative;
-    left: 25px;
+    left: 10px;
 }
 
 .project-header::after {
