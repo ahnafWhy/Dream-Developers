@@ -12,7 +12,7 @@ body {
 
 .site-header {
     background: black;
-    height: 96px;
+    height: 95px;
 }
 
 .container {
@@ -78,7 +78,7 @@ body {
     text-decoration: none;
     font-weight: bold;
     color: white;
-    padding: 15px 25px;
+    padding: 14.5px 25px;
     position: absolute;
     padding-left: 40px;
     right: 0;
@@ -105,7 +105,7 @@ body {
 /*Hero Section*/
 
 .hero {
-    height: 70vh;
+    height: 65vh;
     background-image: url("slider-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -207,7 +207,7 @@ body {
 .project-tabs .active {
     color: darkturquoise;
     position: relative;
-    left: 10px;
+    left: 35px;
 }
 
 .project-header::after {
@@ -744,11 +744,15 @@ body {
         right: 0;
     }
 
+    .hero {
+        height: 55vh;
+    }
+
     .hero-content {
         width: 100%;
-        max-width: 480px;
+        max-width: 450px;
         position: relative;
-        top: 200px;
+        top: 170px;
     }
 
     .hero-txt h1 {
@@ -928,11 +932,15 @@ body {
         transform: translateY(-50%);
     }
 
+    .hero {
+        height: 50vh;
+    }
+
     .hero-content {
         width: 100%;
-        max-width: 450px;
+        max-width: 400px;
         position: relative;
-        top: 200px;
+        top: 150px;
     }
 
     .hero-txt h1 {
@@ -1115,14 +1123,15 @@ body {
     .navbar {
         float: none;
         display: none;
-        position: relative;
+        position: absolute;
         clear: both;
         width: 100%;
-        margin: 0;
-        padding: 0;
-        background: black;
+        margin: 0 auto;
+        padding: 0 auto;
         z-index: 1;
         align-content: center;
+        top: 67px;
+        left: 0;
     }
 
     .side-menu {
@@ -1164,11 +1173,11 @@ body {
         text-decoration: none;
         font-weight: bold;
         color: white;
-        padding: 15px 25px;
+        padding: 15px 0px;
         position: absolute;
         padding-left: 40px;
-        margin-right: 75px;
-        right: 0;
+        right: 75px;
+        z-index: 100;
     }
 
     .phone-no span {
@@ -1196,10 +1205,31 @@ body {
     }
 
     .hero-content {
-        width: 100%;
+        float: left;
+        max-width: 300px;
+        height: 120px;
+        top: 50px;
+    }
+
+    .hero-content p {
+        width: 90%;
         max-width: 350px;
-        position: relative;
-        top: 30px;
+        font-size: 12px;
+        text-align: left;
+        margin-top: 5px;
+    }
+
+    .hero-content h2 {
+        font-size: 12px;
+    }
+
+    .slider-arrow {
+        right: 30px;
+    }
+
+    .slider-arrow span {
+        font-size: 40px;
+        margin-left: 15px;
     }
 
     .hero-txt h1 {
@@ -1225,7 +1255,6 @@ body {
 
     .project-tabs a {
         float: left;
-        margin-right: 25px;
         margin-top: 0;
     }
 
@@ -1262,29 +1291,33 @@ body {
     }
 
     .project-gallery {
-        width: 100%;
-        margin: -100px 30px;
-        padding: 20px 20px;
-
+        width: 50%;
+        margin: 0 auto;
     }
 
     .project-card {
-        width: 40%;
-        margin-right: 8%;
-        margin-top: 8%;
+        float: none;
+        width: 90%;
+        margin: 15px auto;
+        top: 15px;
+    }
+
+    .project-card:last-child {
+        margin: 0 auto;
     }
 
     .about-left {
-        width: 40%;
-        float: left;
-    }
-
-    .about-left img {
+        float: none;
         width: 100%;
     }
 
+    .about-left img {
+        width: 50%;
+        margin: 0 auto;
+    }
+
     .about-center {
-        width: 55%;
+        width: 100%;
         float: right;
         left: 0;
     }
@@ -1359,7 +1392,7 @@ body {
     .footer-address,
     .footer-subscribe {
         float: none;
-        width: 50%;
+        width: 100%;
         margin-bottom: 75px;
         text-align: left;
         margin-left: 0px;
@@ -1393,15 +1426,16 @@ body {
 
     .navbar {
         float: none;
-        position: relative;
-        clear: both;
         display: none;
+        position: absolute;
+        clear: both;
         width: 100%;
-        margin: 0;
-        padding: 0;
-        background: #000;
+        margin: 0 auto;
+        padding: 0 auto;
         z-index: 1;
         align-content: center;
+        top: 67px;
+        left: 0;
     }
 
     .side-menu {
@@ -1443,10 +1477,10 @@ body {
         text-decoration: none;
         font-weight: bold;
         color: white;
-        padding: 15px 25px;
+        padding: 15px 0px;
         position: absolute;
         padding-left: 40px;
-        margin-right: 75px;
+        margin-right: 65px;
         right: 0;
     }
 
@@ -1475,11 +1509,32 @@ body {
     }
 
     .hero-content {
-        font-size: 10px;
-        width: 100%;
+        float: left;
         max-width: 250px;
-        position: relative;
-        top: 0px;
+        height: 100px;
+        top: 30px;
+    }
+
+    .hero-content h2 {
+        font-size: 10px;
+        margin-top: -15px;
+    }
+
+    .hero-content p {
+        width: 90%;
+        max-width: 350px;
+        font-size: 10px;
+        text-align: left;
+        margin-top: 15px;
+    }
+
+    .slider-arrow {
+        right: 30px;
+    }
+
+    .slider-arrow span {
+        font-size: 40px;
+        margin-left: 5px;
     }
 
     .hero-txt h1 {
@@ -1491,5 +1546,11 @@ body {
         font-size: 12px;
         line-height: 1.5;
         text-align: center;
+    }
+
+    .project-tabs .active {
+        color: darkturquoise;
+        position: relative;
+        left: 0;
     }
 }
