@@ -6,25 +6,30 @@
     box-sizing: border-box;
 }
 
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
 body {
     font-family: 'Montserrat', sans-serif;
 }
 
 .site-header {
     background: black;
-    height: 95px;
 }
 
 .container {
     max-width: 1400px;
+    position: relative;
     margin: 0 auto;
-    padding: 0 60px;
+    padding: 17px 60px;
 }
 
 .logo {
     float: left;
     text-decoration: none;
-    margin-top: 8px;
 }
 
 .logo img {
@@ -38,29 +43,40 @@ body {
     float: left;
     color: white;
     font-size: 20px;
+    white-space: nowrap;
+    font-size: 20px;
     margin-top: 48px;
     margin-left: -42px;
-    white-space: nowrap;
 }
 
 .logo span strong {
-    font-weight: 700;
+    font-weight: 800;
 }
 
 .navbar {
     float: left;
-    margin-left: 150px;
-    margin-top: 38px;
+    margin-left: 120px;
+    margin-top: 50px;
 }
 
-.navbar a {
+.navbar ul {
+    list-style-type: none;
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar ul li {
+    float: left;
+}
+
+.navbar ul li a {
     text-decoration: none;
     color: gray;
     font-size: 15px;
     font-weight: 600;
-    position: relative;
-    top: 19.5px;
-    padding: 19px 30px;
+    padding: 20px 30px;
 }
 
 .navbar a:hover {
@@ -73,22 +89,18 @@ body {
 }
 
 .phone-no {
-    float: right;
-    margin-top: 47px;
+    position: absolute;
     text-decoration: none;
     font-weight: bold;
     color: white;
-    padding: 14.5px 25px;
-    position: absolute;
-    padding-left: 40px;
+    top: 47px;
+    padding: 20px 30px;
     right: 0;
 }
 
 .phone-logo {
     position: absolute;
-    left: 20px;
-    top: 50%;
-    transform: translateY(-50%);
+    left: 10px;
 }
 
 .phone-no:hover {
@@ -717,32 +729,35 @@ body {
 
 /*Responsive Section*/
 
-@media (max-width: 1375px) {
+@media (max-width: 1300px) {
 
-    .navbar {
-        margin-left: 0;
-        padding: 0 60px;
-        margin-top: 37px;
+    .container {
+        padding: 17px 60px;
     }
 
-    .navbar a {
-        font-size: 14px;
-        position: relative;
-        top: 21px;
-        padding: 18px 12px;
+    .navbar {
+        float: left;
+        margin-left: auto;
+        margin-top: 50px;
+    }
+
+    .navbar ul li a {
+        text-decoration: none;
+        color: gray;
+        font-size: 15px;
+        font-weight: 600;
+        padding: 20px 15px;
+        margin-left: 10px;
     }
 
     .phone-no {
-        float: right;
-        margin-top: 47px;
-        text-decoration: none;
-        font-weight: bold;
-        color: white;
-        padding: 15px 5px;
+        padding: 20px 30px;
+        right: -15px;
+    }
+
+    .phone-logo {
         position: absolute;
-        padding-left: 40px;
-        margin-left: auto;
-        right: 0;
+        left: 10px;
     }
 
     .hero {
@@ -750,7 +765,6 @@ body {
     }
 
     .hero-content {
-        width: 100%;
         max-width: 450px;
         position: relative;
         top: 170px;
@@ -875,48 +889,12 @@ body {
 
 @media (max-width: 992px) {
     .container {
-        padding: 0 20px;
-    }
-
-    .site-header {
-        background: black;
-        height: 91px;
-    }
-
-    .logo {
-        margin-top: 22px;
-    }
-
-    .logo img {
-        height: 50px;
-    }
-
-    .logo span {
-        font-size: 15px;
-        margin-top: 35px;
-        margin-left: -32px;
-    }
-
-    .navbar {
-        margin-left: 0;
-        padding: 0 60px;
-    }
-
-    .navbar a {
-        font-size: 14px;
-        position: relative;
-        top: 20.5px;
-        padding: 14px 10px;
+        padding: 17px 20px;
     }
 
     .phone-no {
-        float: right;
         margin-top: 41px;
-        text-decoration: none;
-        font-weight: bold;
-        color: white;
         padding: 25px 25px;
-        position: absolute;
         padding-left: 25px;
         right: 0;
     }
@@ -927,10 +905,12 @@ body {
 
     .phone-logo {
         position: absolute;
-        width: 15px;
-        left: 20px;
-        top: 55%;
-        transform: translateY(-50%);
+        left: 30px;
+        bottom: 50px;
+    }
+
+    .phone-no:hover {
+        display: none;
     }
 
     .hero {
@@ -1131,7 +1111,7 @@ body {
         padding: 0 auto;
         z-index: 1;
         align-content: center;
-        top: 67px;
+        top: 80px;
         left: 0;
     }
 
@@ -1139,7 +1119,7 @@ body {
         display: none;
     }
 
-    .navbar a {
+    .navbar ul li a {
         display: block;
         color: white;
         padding: 12px 20px;
@@ -1147,6 +1127,10 @@ body {
         background-color: black;
         border-top: 1px solid gray;
         top: 13px;
+    }
+
+    .navbar ul li {
+        float: none;
     }
 
     .mobile-side-menu {
@@ -1189,8 +1173,6 @@ body {
         position: absolute;
         width: 15px;
         left: 20px;
-        top: 50%;
-        transform: translateY(-50%);
     }
 
     .hamburger {
