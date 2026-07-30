@@ -198,8 +198,11 @@ body {
 }
 
 .project-header {
-    width: 100%;
+    position: relative;
+    display: inline-block;
+    border-bottom: 1.5px solid rgb(219, 214, 214);
 }
+
 
 .project-header h2 {
     float: left;
@@ -207,19 +210,23 @@ body {
     padding-right: 40px;
 }
 
-.project-tabs a {
+.project-tabs {
     float: left;
+}
+
+.project-tabs a {
     text-decoration: none;
     color: gray;
-    margin-right: 100px;
+    padding-left: 30px;
     font-size: 13px;
-    margin-top: 5px;
 }
 
 .project-tabs .active {
     color: darkturquoise;
-    position: relative;
-    left: 35px;
+}
+
+.active {
+    margin-right: 30px;
 }
 
 .project-header::after {
@@ -235,7 +242,7 @@ body {
     background-image: url("residential.png");
     background-repeat: no-repeat;
     background-position: -24px 0;
-    margin-right: 6px;
+    margin-right: 5px;
     vertical-align: middle;
     position: relative;
     top: -5px;
@@ -248,7 +255,7 @@ body {
     background-image: url("commercial.png");
     background-repeat: no-repeat;
     background-position: -24px 0;
-    margin-right: 6px;
+    margin-right: 5px;
     vertical-align: middle;
 }
 
@@ -256,24 +263,15 @@ body {
     background-position: 0 0;
 }
 
-.project-line {
-    float: left;
-    position: relative;
-    width: 100%;
-    max-width: 585px;
-    border: none;
-    border-bottom: 1px solid gray;
-}
-
-.project-line::before {
+.project-header::after {
     float: left;
     content: "";
     position: absolute;
     width: 1px;
-    background: gray;
+    background: rgb(219, 214, 214);
     left: 75%;
     height: 30px;
-    top: -30px;
+    top: -5px;
 }
 
 .project-gallery {
@@ -365,33 +363,36 @@ body {
 
 .about-left {
     float: left;
-    width: 33%;
+    width: 63%;
 }
 
 .about-left img {
-    width: 80%;
-    display: block;
+    float: left;
+    width: 45%;
 }
 
 .about-center {
-    position: relative;
     float: left;
-    width: 26%;
-    padding-top: 5px;
-    right: 50px;
+    width: 50%;
+    margin-left: 5%;
 }
 
 .about-center h3 {
-    font-size: 26px;
+    font-size: 24px;
     font-weight: 300;
-    width: 430px;
     line-height: 1.55;
 }
 
 .highlight {
     color: darkturquoise;
-    font-size: 17.5px;
+    font-size: 16.2px;
     margin-top: 18px;
+}
+
+.about-left::after {
+    content: "";
+    display: block;
+    clear: both;
 }
 
 .info-box {
@@ -417,13 +418,25 @@ body {
     text-decoration: none;
 }
 
+.about-description {
+    float: left;
+    width: 99%;
+    margin-top: 10px;
+}
+
+.about-description p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: gray;
+    text-align: justify;
+}
+
 .about-right {
-    float: right;
-    padding-top: 0;
+    float: left;
+    width: 34%;
     padding-left: 30px;
-    position: relative;
     margin-top: 5px;
-    width: 35%;
+    margin-left: 3%;
     border-left: 5px solid rgb(209, 209, 209);
 }
 
@@ -445,19 +458,7 @@ body {
     clear: both;
 }
 
-.about-description {
-    position: relative;
-    margin-top: 280px;
-    width: 90%;
-}
 
-.about-description p {
-    width: 70%;
-    font-size: 15px;
-    line-height: 1.6;
-    color: gray;
-    text-align: justify;
-}
 
 /*Footer Section*/
 
@@ -483,7 +484,6 @@ body {
 
 .lr-arrow {
     float: right;
-    position: relative;
     margin: -15px 0px;
 }
 
@@ -513,15 +513,15 @@ body {
 .footer-links {
     float: left;
     width: 24%;
-    margin-left: 40px;
-    padding-left: 100px;
+    margin-left: 20px;
+    padding-left: 80px;
 }
 
 .footer-address {
     float: left;
     width: 24%;
-    margin-left: 10px;
-    padding-left: 50px;
+    margin: 0 10px;
+    padding: 0 50px;
 }
 
 .footer-address strong {
@@ -537,7 +537,7 @@ body {
 .footer-subscribe {
     float: left;
     width: 24%;
-    padding: 0 65px;
+
 }
 
 .container::after {
@@ -560,7 +560,6 @@ body {
     background-size: contain;
     vertical-align: middle;
     margin-left: 15px;
-    position: relative;
 }
 
 .footer strong {
@@ -729,7 +728,7 @@ body {
 
 /*Responsive Section*/
 
-@media (max-width: 1300px) {
+@media (max-width: 1250px) {
 
     .container {
         padding: 17px 60px;
@@ -752,7 +751,7 @@ body {
 
     .phone-no {
         padding: 20px 30px;
-        right: -15px;
+        right: -5px;
     }
 
     .phone-logo {
@@ -785,63 +784,6 @@ body {
         font-size: 25px;
         margin-bottom: 30px;
         margin-left: 0;
-    }
-
-    .about-left {
-        float: left;
-        width: 33%;
-    }
-
-    .about-left img {
-        width: 80%;
-        display: block;
-    }
-
-    .about-center {
-        position: relative;
-        float: left;
-        padding-top: 5px;
-        right: 20px;
-    }
-
-    .about-center h3 {
-        font-size: 20px;
-        width: 300px;
-    }
-
-    .highlight {
-        font-size: 15px;
-        margin-top: 18px;
-    }
-
-    .about-description {
-        position: relative;
-        margin-top: 250px;
-    }
-
-    .about-description p {
-        width: 65%;
-        font-size: 15px;
-    }
-
-    .about-right h4 {
-        font-size: 18px;
-    }
-
-    .about-right p {
-        font-size: 15px;
-    }
-
-    .about-right {
-        border-left: 4px solid rgb(209, 209, 209);
-    }
-
-    .info-box::before {
-        left: -20px;
-    }
-
-    .about-right {
-        padding-left: 20px;
     }
 
     .project-info {
@@ -941,59 +883,6 @@ body {
         margin-left: 0;
     }
 
-    .about-left {
-        float: left;
-        width: 33%;
-    }
-
-    .about-left img {
-        width: 75%;
-        display: block;
-    }
-
-    .about-center {
-        position: relative;
-        float: left;
-        padding-top: 5px;
-        right: 20px;
-    }
-
-    .about-center h3 {
-        font-size: 14px;
-        width: 250px;
-    }
-
-    .highlight {
-        font-size: 12px;
-        margin-top: 18px;
-    }
-
-    .about-description {
-        position: relative;
-        margin-top: 175px;
-    }
-
-    .about-description p {
-        width: 65%;
-        font-size: 12px;
-    }
-
-    .about-right h4 {
-        font-size: 14px;
-    }
-
-    .about-right p {
-        font-size: 12px;
-    }
-
-    .about-right {
-        border-left: 4px solid rgb(209, 209, 209);
-        padding-left: 20px;
-    }
-
-    .info-box::before {
-        left: -20px;
-    }
 
     .project-info {
         width: 100%;
@@ -1050,7 +939,7 @@ body {
 
     .footer-links {
         float: left;
-        width: 50%;
+        width: 100%;
         margin-bottom: 75px;
         margin-left: 0px;
         margin-right: 0;
@@ -1060,7 +949,7 @@ body {
     .footer-address,
     .footer-subscribe {
         float: left;
-        width: 50%;
+        width: 100%;
         margin-bottom: 75px;
         margin-left: 0;
         margin-right: 0;
@@ -1125,7 +1014,7 @@ body {
         padding: 12px 20px;
         margin: 0px;
         background-color: black;
-        border-top: 1px solid gray;
+        border-top: 2px solid gray;
         top: 13px;
     }
 
@@ -1141,14 +1030,15 @@ body {
     .mobile-side-menu a {
         display: block;
         color: white;
+        font-size: 15px;
+        font-weight: 600;
         text-decoration: none;
         padding: 12px 20px;
         background: black;
-        border-top: 1px solid gray;
+        border-top: 2px solid gray;
     }
 
     .mobile-side-menu {
-        border-top: 2px solid gray;
         margin-top: -2px;
     }
 
@@ -1218,6 +1108,7 @@ body {
     .hero-txt h1 {
         font-size: 30px;
         text-align: center;
+        padding-top: 50px;
     }
 
     .hero-txt p {
@@ -1226,29 +1117,16 @@ body {
         text-align: center;
     }
 
-    .project-header h2 {
-        float: none;
-        margin-right: 0;
-        margin-bottom: 15px;
-    }
-
     .project-tabs {
         float: none;
+        margin-top: 40px;
     }
 
-    .project-tabs a {
-        float: left;
-        margin-top: 0;
-    }
-
-    .project-line {
-        clear: both;
-        margin-top: 15px;
-        max-width: 100%;
-    }
-
-    .project-line::before {
-        display: none;
+    .project-header::after {
+        float: none;
+        content: "";
+        left: 55%;
+        top: 35px;
     }
 
     .project-info {
@@ -1295,18 +1173,19 @@ body {
     }
 
     .about-left img {
+        float: none;
         width: 50%;
+        display: block;
         margin: 0 auto;
     }
 
     .about-center {
         width: 100%;
-        float: right;
         left: 0;
+        margin-left: 0;
     }
 
     .about-center h3 {
-        width: 100%;
         font-size: 20px;
         line-height: 1.5;
     }
@@ -1320,21 +1199,9 @@ body {
         clear: both;
         width: 100%;
         top: 40px;
-        padding-left: 0;
+        margin-top: 25px;
+        margin-left: 0;
         border-left: none;
-        height: auto;
-    }
-
-    .about-description {
-        width: 100%;
-        clear: both;
-        margin-top: 75px;
-    }
-
-    .about-description p {
-        width: 100%;
-        font-size: 14px;
-        line-height: 1.8;
     }
 
     .info-box h4 {
@@ -1455,12 +1322,11 @@ body {
     }
 
     .phone-no {
-        float: right;
-        margin-top: 30px;
+        margin-top: 0px;
         text-decoration: none;
         font-weight: bold;
         color: white;
-        padding: 15px 0px;
+        padding: 0px 0px;
         position: absolute;
         padding-left: 40px;
         margin-right: 65px;
@@ -1523,6 +1389,7 @@ body {
     .hero-txt h1 {
         font-size: 25px;
         text-align: center;
+        padding-top: 50px;
     }
 
     .hero-txt p {
@@ -1531,9 +1398,20 @@ body {
         text-align: center;
     }
 
-    .project-tabs .active {
-        color: darkturquoise;
-        position: relative;
-        left: 0;
+    .project-tabs a {
+        text-decoration: none;
+        color: gray;
+        padding-left: 10px;
+        font-size: 10px;
     }
+
+    .active {
+        margin-right: 30px;
+    }
+
+    .project-header::after {
+        display: none;
+    }
+}
+
 }
