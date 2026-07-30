@@ -537,7 +537,6 @@ body {
 .footer-subscribe {
     float: left;
     width: 24%;
-
 }
 
 .container::after {
@@ -747,11 +746,6 @@ body {
         font-weight: 600;
         padding: 20px 15px;
         margin-left: 10px;
-    }
-
-    .phone-no {
-        padding: 20px 30px;
-        right: -5px;
     }
 
     .phone-logo {
@@ -1398,11 +1392,21 @@ body {
         text-align: center;
     }
 
+    .featured-projects {
+    margin: 40px auto;
+}
+
     .project-tabs a {
         text-decoration: none;
         color: gray;
         padding-left: 10px;
         font-size: 10px;
+    }
+
+    .project-header h2 {
+        float: none;
+        font-size: 20px;
+        margin: 0 auto;
     }
 
     .active {
@@ -1412,6 +1416,4 @@ body {
     .project-header::after {
         display: none;
     }
-}
-
 }
