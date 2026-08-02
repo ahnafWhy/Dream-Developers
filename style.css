@@ -281,9 +281,9 @@ body {
 
 .project-card {
     float: left;
+    position: relative;
     width: 24.25%;
     margin-right: 1%;
-    position: relative;
     overflow: hidden;
 }
 
@@ -298,12 +298,11 @@ body {
 
 .project-info {
     position: absolute;
-    width: 350px;
-    height: 95px;
+    width: 100%;
+    height: 100px;
     background: url(text-backgorund.png) no-repeat;
     background-size: 100% 100%;
     padding: 18px 25px;
-    padding-right: 50px;
     text-align: center;
     transition: opacity .4s ease;
 }
@@ -364,6 +363,7 @@ body {
 .about-left {
     float: left;
     width: 63%;
+    margin-right: 3%;
 }
 
 .about-left img {
@@ -420,7 +420,7 @@ body {
 
 .about-description {
     float: left;
-    width: 99%;
+    width: 100%;
     margin-top: 10px;
 }
 
@@ -434,16 +434,14 @@ body {
 .about-right {
     float: left;
     width: 34%;
-    padding-left: 30px;
-    margin-top: 5px;
-    margin-left: 3%;
     border-left: 5px solid rgb(209, 209, 209);
+    padding-left: 20px;
 }
 
 .info-box::before {
     content: "";
     position: absolute;
-    left: -30px;
+    left: -20px;
     top: 3px;
     width: 0;
     height: 0;
@@ -476,15 +474,20 @@ body {
 }
 
 .testimonial-bottom {
-    width: 75%;
+    float: left;
+    position: relative;
+    width: 70%;
     height: 1px;
     background: gray;
-    margin-top: 5px;
+    margin-top: 15px;
 }
 
 .lr-arrow {
     float: right;
-    margin: -15px 0px;
+}
+
+.lr-arrow a {
+    display: inline-block;
 }
 
 .lr-arrow img {
@@ -521,7 +524,7 @@ body {
     float: left;
     width: 24%;
     margin: 0 10px;
-    padding: 0 50px;
+    padding: 0 15px;
 }
 
 .footer-address strong {
@@ -551,14 +554,14 @@ body {
     margin-bottom: 40px;
 }
 
+
 .footer-icon {
     background: url("exclm-sign.png") no-repeat;
     width: 40px;
     height: 40px;
     display: inline-block;
-    background-size: contain;
+    background-size: 100% 100%;
     vertical-align: middle;
-    margin-left: 15px;
 }
 
 .footer strong {
@@ -625,6 +628,16 @@ body {
     cursor: pointer;
 }
 
+.social-title {
+    margin-top: 50px;
+}
+
+.social-title a {
+    float: left;
+    margin-right: 2px;
+}
+
+
 .facebook-icon {
     width: 32px;
     height: 32px;
@@ -632,6 +645,7 @@ body {
     background-image: url("facebook-icon.png");
     background-repeat: no-repeat;
     background-position: -32px 0;
+
 }
 
 .facebook-icon:hover {
@@ -820,6 +834,10 @@ body {
     .footer-address {
         padding-left: 10px;
     }
+
+    .testimonial-bottom {
+        width: 65%;
+    }
 }
 
 
@@ -880,7 +898,7 @@ body {
 
     .project-info {
         width: 100%;
-        height: 75px;
+        height: 70px;
         padding: 10px 8px;
         background-size: 100% 100%;
     }
@@ -1125,8 +1143,8 @@ body {
 
     .project-info {
         width: 100%;
-        height: 75px;
-        padding: 10px 8px;
+        height: 80px;
+        padding: 18px 25px;
         background-size: 100% 100%;
     }
 
@@ -1393,8 +1411,8 @@ body {
     }
 
     .featured-projects {
-    margin: 40px auto;
-}
+        margin: 40px auto;
+    }
 
     .project-tabs a {
         text-decoration: none;
@@ -1415,5 +1433,12 @@ body {
 
     .project-header::after {
         display: none;
+    }
+
+    .project-info {
+        width: 100%;
+        height: 65px;
+        padding: 15px 20px;
+        background-size: 100% 100%;
     }
 }
