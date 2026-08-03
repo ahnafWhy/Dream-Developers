@@ -551,7 +551,16 @@ body {
 .footer h3 {
     color: white;
     font-size: 15px;
-    margin-bottom: 40px;
+    margin-bottom: 70px;
+
+}
+
+.footer-links h3 {
+    color: white;
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 60px;
+    margin-right: 20px;
 }
 
 
@@ -586,7 +595,6 @@ body {
     color: gray;
     text-decoration: none;
     font-size: 15px;
-    margin-left: 5px;
 }
 
 .footer-links a:hover {
@@ -609,6 +617,14 @@ body {
 
 .footer-links li:hover a {
     color: white;
+}
+
+.footer-address h3 {
+    color: white;
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 60px;
+    margin-right: 20px;
 }
 
 .footer-subscribe input {
@@ -1353,7 +1369,7 @@ body {
         position: absolute;
         width: 15px;
         left: 20px;
-        top: 50%;
+        top: -2px;
         transform: translateY(-50%);
     }
 
